@@ -15,9 +15,11 @@ Cada agente roda num terminal de verdade, e você liga os terminais por fios par
 
 <br>
 
-### [⬇️ Baixar o instalador](https://github.com/kauecalixto/CalixtoAI/raw/main/Calixto-AI-Setup.exe)
+### [⬇️ Baixar o instalador](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.0-assistente/Calixto-AI-Setup-0.1.0.exe)
 
 <sub>Um arquivo só · sem pedir administrador · abre o app no fim</sub>
+
+<sub>Versão 0.1.0 com o Assistente · [página da versão](https://github.com/kauecalixto/CalixtoAI/releases/tag/v0.1.0-assistente) · SHA-256 `8761d584acf96960eef0e73683171f68d758357c002dd53a120eca01894af7d9`</sub>
 
 </div>
 
@@ -38,9 +40,11 @@ Cada agente roda num terminal de verdade, e você liga os terminais por fios par
 
 ## Instalar
 
-1. Baixe o [`Calixto-AI-Setup.exe`](https://github.com/kauecalixto/CalixtoAI/raw/main/Calixto-AI-Setup.exe). Se clonar o repositório em vez de baixar, rode `git lfs pull` para receber o arquivo completo.
+1. Baixe o [`Calixto-AI-Setup.exe`](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.0-assistente/Calixto-AI-Setup-0.1.0.exe). Se clonar o repositório em vez de baixar, rode `git lfs pull` para receber o arquivo completo.
 2. Abra o arquivo. Uma janela de console mostra o progresso e, no fim, o Calixto AI abre sozinho.
 3. O instalador copia o app para `%LOCALAPPDATA%\Programs\Calixto AI` e cria atalhos na Área de Trabalho e no Menu Iniciar. Não pede administrador.
+
+**Novo nesta versão:** o **Assistente** do workspace (botão "Assistente" na barra de cima). Você pergunta sobre os arquivos do projeto e ele usa ferramentas somente leitura, mostra cada ferramenta que usou, recusa arquivos de credenciais e pode ser **cancelado** a qualquer momento. Precisa de uma chave de modelo cadastrada nas configurações do app.
 
 **Atualizar:** rode o instalador novo; ele fecha o Calixto aberto e troca os arquivos. Seus projetos e configurações ficam em outra pasta e não são tocados.
 
