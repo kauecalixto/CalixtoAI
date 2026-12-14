@@ -15,11 +15,11 @@ Cada agente roda num terminal de verdade, e você liga os terminais por fios par
 
 <br>
 
-### [⬇️ Baixar o instalador](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.0-assistente/Calixto-AI-Setup-0.1.0.exe)
+### [⬇️ Baixar o instalador](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.1-chaves/Calixto-AI-Setup-0.1.0.exe)
 
 <sub>Um arquivo só · sem pedir administrador · abre o app no fim</sub>
 
-<sub>Versão 0.1.0 com o Assistente · [página da versão](https://github.com/kauecalixto/CalixtoAI/releases/tag/v0.1.0-assistente) · SHA-256 `8761d584acf96960eef0e73683171f68d758357c002dd53a120eca01894af7d9`</sub>
+<sub>Versão 0.1.0 com o Assistente · [página da versão](https://github.com/kauecalixto/CalixtoAI/releases/tag/v0.1.1-chaves) · SHA-256 `e127358917e62eb9cf0d90cdbd0630694ee40abc97378a8fc862f68db08a0eab`</sub>
 
 </div>
 
@@ -40,11 +40,11 @@ Cada agente roda num terminal de verdade, e você liga os terminais por fios par
 
 ## Instalar
 
-1. Baixe o [`Calixto-AI-Setup.exe`](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.0-assistente/Calixto-AI-Setup-0.1.0.exe). Se clonar o repositório em vez de baixar, rode `git lfs pull` para receber o arquivo completo.
+1. Baixe o [`Calixto-AI-Setup.exe`](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.1-chaves/Calixto-AI-Setup-0.1.0.exe). Se clonar o repositório em vez de baixar, rode `git lfs pull` para receber o arquivo completo.
 2. Abra o arquivo. Uma janela de console mostra o progresso e, no fim, o Calixto AI abre sozinho.
 3. O instalador copia o app para `%LOCALAPPDATA%\Programs\Calixto AI` e cria atalhos na Área de Trabalho e no Menu Iniciar. Não pede administrador.
 
-**Novo nesta versão:** o **Assistente** do workspace (botão "Assistente" na barra de cima). Você pergunta sobre os arquivos do projeto e ele usa ferramentas somente leitura, mostra cada ferramenta que usou, recusa arquivos de credenciais e pode ser **cancelado** a qualquer momento. Precisa de uma chave de modelo: por enquanto o app a lê da variável de ambiente `NVIDIA_API_KEY`, `GROQ_API_KEY` ou `GOOGLE_API_KEY` (não há tela para cadastrar chave). Abra o Calixto pelo PowerShell: `$env:NVIDIA_API_KEY="sua-chave"; & "$env:LOCALAPPDATA\Programs\Calixto AI\Calixto.exe"`.
+**Novo nesta versão:** o **Assistente** do workspace (botão "Assistente" na barra de cima). Você pergunta sobre os arquivos do projeto e ele usa ferramentas somente leitura, mostra cada ferramenta que usou, recusa arquivos de credenciais e pode ser **cancelado** a qualquer momento. Precisa de uma chave de modelo: abra **Configurações → Idiomas → Chaves do Assistente**, cole a chave do provedor (NVIDIA, Groq ou Google) e clique em **Salvar chave**. Ela fica guardada criptografada neste computador e nunca volta a aparecer na tela. O mesmo cadastro vale para o provedor de tradução (NVIDIA, Groq e Google).
 
 **Atualizar:** rode o instalador novo; ele fecha o Calixto aberto e troca os arquivos. Seus projetos e configurações ficam em outra pasta e não são tocados.
 
