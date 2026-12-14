@@ -15,11 +15,11 @@ Cada agente roda num terminal de verdade, e você liga os terminais por fios par
 
 <br>
 
-### [⬇️ Baixar o instalador](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.1-chaves/Calixto-AI-Setup-0.1.0.exe)
+### [⬇️ Baixar o instalador](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.2-traducao/Calixto-AI-Setup-0.1.0.exe)
 
 <sub>Um arquivo só · sem pedir administrador · abre o app no fim</sub>
 
-<sub>Versão 0.1.0 com o Assistente · [página da versão](https://github.com/kauecalixto/CalixtoAI/releases/tag/v0.1.1-chaves) · SHA-256 `e127358917e62eb9cf0d90cdbd0630694ee40abc97378a8fc862f68db08a0eab`</sub>
+<sub>Versão 0.1.0 com o Assistente · [página da versão](https://github.com/kauecalixto/CalixtoAI/releases/tag/v0.1.2-traducao) · SHA-256 `98c41df05c48952ece8aac517ebb0871db38013ba0f44389830f00a8b18b96b5`</sub>
 
 </div>
 
@@ -40,7 +40,7 @@ Cada agente roda num terminal de verdade, e você liga os terminais por fios par
 
 ## Instalar
 
-1. Baixe o [`Calixto-AI-Setup.exe`](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.1-chaves/Calixto-AI-Setup-0.1.0.exe). Se clonar o repositório em vez de baixar, rode `git lfs pull` para receber o arquivo completo.
+1. Baixe o [`Calixto-AI-Setup.exe`](https://github.com/kauecalixto/CalixtoAI/releases/download/v0.1.2-traducao/Calixto-AI-Setup-0.1.0.exe). Se clonar o repositório em vez de baixar, rode `git lfs pull` para receber o arquivo completo.
 2. Abra o arquivo. Uma janela de console mostra o progresso e, no fim, o Calixto AI abre sozinho.
 3. O instalador copia o app para `%LOCALAPPDATA%\Programs\Calixto AI` e cria atalhos na Área de Trabalho e no Menu Iniciar. Não pede administrador.
 
