@@ -44,7 +44,7 @@ Cada agente roda num terminal de verdade, e você liga os terminais por fios par
 2. Abra o arquivo. Uma janela de console mostra o progresso e, no fim, o Calixto AI abre sozinho.
 3. O instalador copia o app para `%LOCALAPPDATA%\Programs\Calixto AI` e cria atalhos na Área de Trabalho e no Menu Iniciar. Não pede administrador.
 
-**Novo nesta versão:** o **Assistente** do workspace (botão "Assistente" na barra de cima). Você pergunta sobre os arquivos do projeto e ele usa ferramentas somente leitura, mostra cada ferramenta que usou, recusa arquivos de credenciais e pode ser **cancelado** a qualquer momento. Precisa de uma chave de modelo cadastrada nas configurações do app.
+**Novo nesta versão:** o **Assistente** do workspace (botão "Assistente" na barra de cima). Você pergunta sobre os arquivos do projeto e ele usa ferramentas somente leitura, mostra cada ferramenta que usou, recusa arquivos de credenciais e pode ser **cancelado** a qualquer momento. Precisa de uma chave de modelo: por enquanto o app a lê da variável de ambiente `NVIDIA_API_KEY`, `GROQ_API_KEY` ou `GOOGLE_API_KEY` (não há tela para cadastrar chave). Abra o Calixto pelo PowerShell: `$env:NVIDIA_API_KEY="sua-chave"; & "$env:LOCALAPPDATA\Programs\Calixto AI\Calixto.exe"`.
 
 **Atualizar:** rode o instalador novo; ele fecha o Calixto aberto e troca os arquivos. Seus projetos e configurações ficam em outra pasta e não são tocados.
 
